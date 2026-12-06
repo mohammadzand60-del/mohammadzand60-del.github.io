@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Punisher-Style AI Portrait Prompt — @mrmozed</title>
+<meta name="description" content="Copy the cinematic Punisher-style AI portrait prompt by @mrmozed.">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#080808;color:#f5f5f5;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh}
+.wrap{max-width:760px;margin:auto;padding:28px 18px 56px}
+.brand{font-size:13px;letter-spacing:.18em;color:#aaa;text-transform:uppercase;margin-bottom:28px}
+h1{font-size:clamp(34px,8vw,64px);line-height:.95;margin:0 0 14px;font-weight:900;letter-spacing:-.04em}
+.red{color:#e3312d}.sub{color:#aaa;line-height:1.55;margin-bottom:24px}
+.card{background:#111;border:1px solid #292929;border-radius:20px;overflow:hidden;box-shadow:0 24px 80px #0008}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid #292929}
+.label{font-size:12px;letter-spacing:.12em;color:#aaa;text-transform:uppercase}
+button{border:0;border-radius:999px;background:#e3312d;color:white;font-weight:800;padding:11px 17px;font-size:14px;cursor:pointer}
+button:active{transform:scale(.97)}
+pre{white-space:pre-wrap;word-wrap:break-word;margin:0;padding:20px;font:14px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#e8e8e8}
+.note{font-size:13px;color:#777;margin-top:18px;text-align:center}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="brand">@mrmozed · AI Visual Experiments</div>
+<h1>PUNISHER-STYLE<br><span class="red">AI PORTRAIT PROMPT</span></h1>
+<p class="sub">Use your own character sheet or portrait as the identity reference, then copy the full prompt below.</p>
+<section class="card">
+<div class="bar"><span class="label">Full Prompt</span><button id="copy">Copy Prompt</button></div>
+<pre id="prompt"></pre>
+</section>
+<p class="note">Created by @mrmozed</p>
+</main>
+<script>
+const prompt="Use the uploaded character sheet as the ONLY identity reference for the subject. Preserve the exact facial identity: same face shape, nose, jawline, eyebrows, eyes, lips, beard pattern, hairline, curly dark hair, skin texture and proportions. Do not beautify, age, or alter the face.\n\nCreate a hyper-realistic cinematic portrait of the same man in the visual style of a dark Punisher-inspired antihero scene.\n\nThe subject is shown from the chest up, facing almost directly toward the camera with a stern, controlled, intimidating expression. His head is slightly raised. No glasses.\n\nLighting: extremely low-key lighting with one narrow hard overhead spotlight. The upper forehead, nose bridge, cheekbones and parts of the face catch the light while the eyes and most of the face disappear naturally into deep black shadows. Strong chiaroscuro. No fill light.\n\nHair: natural short-to-medium dark curly hair with realistic texture and slightly messy volume on top.\n\nFacial hair: realistic short beard and moustache matching the identity reference exactly.\n\nWardrobe: black tactical Punisher-style body armor / vest with a large weathered skull emblem across the chest. The armor is heavily worn, scratched, dirty and battle-damaged, with subtle dark-red dried blood stains, bullet impact marks and rugged tactical straps. Black textured tactical clothing underneath.\n\nComposition: vertical portrait, centered subject, head and torso occupying most of the frame. Camera positioned around chest/eye level with a subtle low-angle heroic feeling. Tight cinematic framing.\n\nBackground: completely black, almost no visible environment. The subject appears to emerge from darkness.\n\nVisual style: dark crime-thriller cinematography, gritty realism, desaturated black and charcoal tones, subtle dirty gray and dark red accents, realistic pores, skin imperfections, fabric texture, scratches and grime. Strong film grain, subtle analog noise, slightly crushed blacks, dramatic contrast.\n\nMood: dangerous, silent, exhausted, battle-hardened, intimidating, morally ambiguous vigilante antihero.\n\nPhotorealistic, cinematic still, realistic anatomy, natural skin, realistic hair, professional movie lighting, 35mm film texture, very high detail, no artificial AI-smooth skin.\n\nNO glasses.\nNO helmet.\nNO mask.\nNO extra people.\nNO text.\nNO logo.\nNO exaggerated muscles.\nNO face modification.\nNO beauty retouching.";
+document.getElementById('prompt').textContent=prompt;
+document.getElementById('copy').onclick=async()=>{await navigator.clipboard.writeText(prompt);const b=document.getElementById('copy');b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy Prompt',1800)}
+</script>
+</body></html>
