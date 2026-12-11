@@ -230,7 +230,7 @@ const englishContent = [
   ['.work .section-heading h2', 'Built for<br><span>specific problems.</span>'],
   ['.work .section-heading p', 'From structure to working tools, every project begins with a real question.'],
   ['.project:nth-child(1) p', 'CRM structure, sales stages, customer records and a plan for migrating data and documents.'],
-  ['.project:nth-child(2) p', 'Design and feasibility study for an integrated financial and business services platform; undergraduate project.'],
+  ['.project:nth-child(2) p', 'I designed and developed the Rasta Financial website and explored the feasibility of an integrated financial and business services platform. I presented the work for my Industrial Engineering undergraduate project course and earned a final grade of 18/20.'],
   ['.project:nth-child(3) p', 'Automation for invoice generation, discounts, inventory control and bank-payment reconciliation—with transparent, traceable transaction records.'],
   ['.project:nth-child(4) p', 'An offline learning simulator for practicing accounting scenarios and workflows.'],
   ['.project:nth-child(5) h3', 'Dynamics 365 Seminar'],
